@@ -30,4 +30,4 @@ I believe that education doesn't end when you leave school. For me, learning has
 *"I didn't graduate from an IT or Computer Science program, but I never graduated from learning."*
 
 ## More About Me
-**[Education](https://github.com/markjasonespelita/markjasonespelita/wiki/Education)** | **[Work Experiences](https://github.com/markjasonespelita/markjasonespelita/wiki/Work-Experiances)** | **Projects**
+**[Education](https://github.com/markjasonespelita/markjasonespelita/wiki/Education)** | **[Work Experiences](https://github.com/markjasonespelita/markjasonespelita/wiki/Work-Experiances)** | **[Projects](https://github.com/markjasonespelita/markjasonespelita/wiki/Projects)**
