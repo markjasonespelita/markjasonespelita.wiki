@@ -18,6 +18,10 @@
 **[Zyphor Operating System](https://zyphor-os.github.io/)** <br>
 A Linux Based Operating System
 
+## Company projects
+
+*Of course, company projects aren't allowed to be disclosed, you fool. 😂🤦‍♂️*
+
 ## Ancient projects
 
 **[Saint Francis College Online Document Request With Tracker](https://sfconlinedocumentrequest.com)** <br>
