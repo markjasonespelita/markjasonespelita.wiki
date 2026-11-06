@@ -15,7 +15,8 @@
 
 ## Current big project
 
-**[Zyphor Operating System](https://zyphor-os.github.io/)**
+**[Zyphor Operating System](https://zyphor-os.github.io/)** <br>
+A Linux Based Operating System
 
 ## Ancient projects
 
