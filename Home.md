@@ -12,4 +12,4 @@ I believe that education doesn't end when you leave school. For me, learning has
 
 **I may not have a degree in IT or Computer Science, but I have the curiosity, determination, and willingness to keep learning and building.**
 
-*"I didn't graduate from an IT or Computer Science program, but I never graduated from learning."
+*"I didn't graduate from an IT or Computer Science program, but I never graduated from learning."*
