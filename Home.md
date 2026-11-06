@@ -13,7 +13,7 @@
   </tr>
 </table>
 
-Hi, I'm **[Mark Jason Espelita](https://www.facebook.com/mark.jason.penote.espelita)**, 27 years old, born on August 11, 1999.
+Hi, I'm **[Mark Jason Espelita](https://www.facebook.com/mark.jason.penote.espelita)**, 27 years old from [Brgy. Salvacion, San Isidro Northern Samar](https://www.google.com/maps/place/Salvacion/@12.3703994,124.3386795,281m/data=!3m2!1e3!4b1!4m6!3m5!1s0x33a7518de6baf34d:0xffa59714c1cf7a84!8m2!3d12.3703994!4d124.3393232!16s%2Fg%2F11spzstbr0?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D), born on August 11, 1999.
 
 I pursued a Bachelor of Science in Business Administration, major in Entrepreneurship in the [University Of Eastern Philippines](https://www.facebook.com/uep100years), and reached my second year before deciding to leave college in 2020. I'm not an IT or Computer Science graduate, nor did I come from a traditional IT academic background.
 
