@@ -1,3 +1,18 @@
+<table>
+  <tr>
+    <td width="100">
+      <a href="https://github.com/markjasonespelita">
+        <img src="https://github.com/markjasonespelita.png?size=128" width="64" height="64" alt="Mark Jason Espelita">
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/markjasonespelita">Mark Jason Espelita</a></strong><br>
+      Fullstack Web Developer/Programmer<br>
+      <sub>markjasonespelita@gmail.com</sub>
+    </td>
+  </tr>
+</table>
+
 Hi, I'm **[Mark Jason Espelita](https://www.facebook.com/mark.jason.penote.espelita)**, 27 years old, born on August 11, 1999.
 
 I pursued a Bachelor of Science in Business Administration, major in Entrepreneurship in the [University Of Eastern Philippines](https://www.facebook.com/uep100years), and reached my second year before deciding to leave college in 2020. I'm not an IT or Computer Science graduate, nor did I come from a traditional IT academic background.
